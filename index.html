@@ -132,7 +132,6 @@
     .app{ grid-template-columns: 1fr; }
     .rail{ position:sticky; top:34px; z-index:5; flex-direction:row; overflow-x:auto; padding:10px; }
     .rail .brand{ display:none; }
-    .rail-foot{ display:none; }
   }
   .rail{
     background:var(--surface-raised);
@@ -158,11 +157,6 @@
   .nav-item .ic{ font-size:15px; width:18px; text-align:center; }
   .nav-item:hover{ background:var(--brand-soft); color:var(--ink); }
   .nav-item.active{ background:var(--brand); color:#fff; }
-  .rail-foot{
-    margin-top:auto; padding:14px 10px 2px;
-    font-family:'IBM Plex Mono', monospace; font-size:10.5px;
-    color:var(--ink-faint); line-height:1.5; border-top:1px solid var(--line); margin-top:16px;
-  }
 
   main.panels{ padding:30px 34px 60px; max-width:1080px; }
   .panel{ display:none; }
@@ -425,9 +419,7 @@
     <button class="nav-item" data-tab="content"><span class="ic">▤</span>Content</button>
     <button class="nav-item" data-tab="quiz"><span class="ic">✓</span>Quizzes &amp; Reports</button>
     <button class="nav-item" data-tab="timeline"><span class="ic">◷</span>Study Timeline</button>
-    <button class="nav-item" data-tab="guide"><span class="ic">✎</span>Study Guide</button>
-    <div class="rail-foot">SNAPSHOT<br><span id="snapshot-date">2026-09-22</span><br>ask Claude to refresh</div>
-  </nav>
+    <button class="nav-item" data-tab="guide"><span class="ic">✎</span>Study Guide</button>  </nav>
 
   <main class="panels">
 

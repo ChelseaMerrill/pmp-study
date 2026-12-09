@@ -15,5 +15,4 @@ Live site: https://chelseamerrill.github.io/pmp-study/
 - Edit `index.html` directly; open it in a browser to check.
 - Keep it a single self-contained file so Pages serves it as-is.
 - When adding a source, base64-encode the markdown (UTF-8) and add it alongside the existing `*_B64` vars.
-- Update the `snapshot-date` in the sidebar when content is refreshed.
 - Pushing to `main` redeploys the site.
